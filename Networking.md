@@ -18,7 +18,7 @@
 
 - moa
   - port:1 public; pvid=900
-  - port:2 management; pvid=1
+  - port:2 management; pvid=900 _public_
   - port:3 client; pvid=200
   - port:4 server; pvid=100
   - port:5 operation; pvid=1
